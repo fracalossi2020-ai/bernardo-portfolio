@@ -163,18 +163,17 @@ body[data-theme="light"] .nav .logo-d{display:block}
 .stage{position:sticky;top:0;height:100vh;height:100svh;min-height:620px;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;--bg:#0D2118;--surface:#133024;--card:#1A3D2C;--ink:#F3F8E8;--muted:#A3BEAD;--accent:#C6F06B;--on-accent:#0D2118;--line:rgba(243,248,232,.14);color:var(--ink)}
 .stage.dragging{cursor:grabbing}
 .stage-inner{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);height:100%;aspect-ratio:1100/1363}
-.stage-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 16%,#000 84%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 10%,#000 84%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 16%,#000 84%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 10%,#000 84%,transparent 100%);mask-composite:intersect}
+.stage-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 5%,#000 95%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 4%,#000 90%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 5%,#000 95%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 4%,#000 90%,transparent 100%);mask-composite:intersect}
 .stage-top{position:absolute;z-index:5;left:clamp(20px,4vw,56px);top:clamp(92px,13vh,120px);display:flex;align-items:center;gap:10px}
-.stage-badge{display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;background:rgba(13,33,24,.6);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px var(--line)}
+.stage-badge{display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;background:#0D2118;box-shadow:inset 0 0 0 1px var(--line)}
 .stage-badge img{width:32px;height:32px;border-radius:50%;object-fit:contain;background:#0D2118;padding:3px}
 .stage-badge b{display:block;font-size:13.5px;font-weight:700;line-height:1.15}
 .stage-badge small{display:block;font-size:11.5px;color:var(--accent)}
-.stage-count{font-family:var(--mono);font-size:12px;padding:8px 13px;border-radius:999px;background:rgba(13,33,24,.6);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px var(--line)}
+.stage-count{font-family:var(--mono);font-size:12px;padding:8px 13px;border-radius:999px;background:#0D2118;box-shadow:inset 0 0 0 1px var(--line)}
 .deck{position:absolute;z-index:3;left:0;right:0;top:16%;height:46%;perspective:1100px}
 .float{position:absolute;inset:0;animation:bob 5s ease-in-out infinite}
 @keyframes bob{50%{translate:0 -9px}}
-.fcard{position:absolute;left:50%;top:0;width:86%;margin-left:-43%;border-radius:14px;overflow:hidden;background:#1d2621;box-shadow:0 0 0 1px rgba(255,255,255,.08);transform-style:preserve-3d;will-change:transform;cursor:pointer}
-.fcard::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.14) 0%,transparent 30%);pointer-events:none}
+.fcard{position:absolute;left:50%;top:0;width:86%;margin-left:-43%;border-radius:14px;overflow:hidden;background:#1d2621;box-shadow:0 0 0 1px rgba(255,255,255,.08);transform-style:preserve-3d;will-change:transform,opacity;backface-visibility:hidden;cursor:pointer}
 .bbar{display:flex;align-items:center;gap:10px;padding:8px 10px;background:#1d2621}
 .bbar .dots{display:flex;gap:5px}
 .bbar .dots i{width:8px;height:8px;border-radius:50%;background:#FF5F57}
@@ -703,3 +702,14 @@ html.lock{overflow:hidden}
   .st-pct{min-width:0}
   .st-tool[data-device]{display:none}
 }
+
+/* projetos: nítido e fluido */
+.fcard{box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+.fcard.front{box-shadow:0 0 0 2px var(--accent)}
+.screen img{backface-visibility:hidden}
+.stage-hint{background:#0D2118;padding:7px 14px;border-radius:999px;color:#F3F8E8}
+.stage-dots{position:absolute;z-index:5;left:50%;bottom:calc(8% - 34px);transform:translateX(-50%);display:flex;gap:8px}
+.stage-dots button{width:9px;height:9px;border-radius:99px;background:rgba(243,248,232,.3);transition:width .35s var(--ease),background .35s}
+.stage-dots button[aria-current="true"]{width:28px;background:var(--accent)}
+.plist button{position:relative}
+.plist button[aria-current="true"]::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:3px;background:var(--accent)}

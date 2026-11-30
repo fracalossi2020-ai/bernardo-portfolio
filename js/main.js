@@ -116,15 +116,15 @@ const wrapOff = (i, p) => { let o = (((i - p) % N) + N) % N; if (o > N / 2) o -=
 function layout() {
   cards.forEach((c, i) => {
     const o = wrapOff(i, pos), a = Math.abs(o);
-    c.style.transform = `translateX(${o * 46}%) translateY(${a * 18}px) translateZ(${-a * 170}px) rotateX(14deg) rotateY(${o * -28}deg) rotateZ(${o * 5 - 2.5}deg) scale(${1 - a * 0.1})`;
-    c.style.opacity = a > 1.7 ? 0 : 1 - a * 0.4;
+    c.style.transform = `translate3d(${o * 46}%, ${a * 18}px, ${-a * 170}px) rotateX(14deg) rotateY(${o * -28}deg) rotateZ(${o * 5 - 2.5}deg) scale(${1 - a * 0.1})`;
+    // nítido: sem escurecer nem desbotar os cards vizinhos; só some o que está longe
+    c.style.opacity = a > 1.6 ? 0 : a > 1.15 ? (1.6 - a) / 0.45 : 1;
     c.style.zIndex = 100 - Math.round(a * 10);
-    c.style.filter = a > 0.3 ? `brightness(${Math.max(0.45, 1 - a * 0.35)})` : '';
     c.style.pointerEvents = a > 1.5 ? 'none' : '';
     c.classList.toggle('front', a < 0.5);
   });
 }
-function setAnim(on) { cards.forEach((c) => (c.style.transition = on && !reduce ? 'transform .75s cubic-bezier(.22,.8,.24,1), opacity .6s, filter .6s' : 'none')); }
+function setAnim(on) { cards.forEach((c) => (c.style.transition = on && !reduce ? 'transform .7s cubic-bezier(.22,.8,.24,1), opacity .5s' : 'none')); }
 
 function updateInfo() {
   const p = PROJECTS[cur];
@@ -132,6 +132,7 @@ function updateInfo() {
   $('#stageCat').textContent = p.category;
   const logo = $('#stageLogo'); logo.style.display = p.logo ? '' : 'none'; if (p.logo) logo.src = p.logo;
   $('#stageCount').textContent = `${pad(cur + 1)} / ${pad(N)}`;
+  $$('#stageDots button').forEach((b, i) => b.setAttribute('aria-current', i === cur));
   $('#stageTitle').innerHTML = `<span>${esc(p.name)}</span>`;
   fitTitle();
   $('#pbar').style.width = `${((cur + 1) / N) * 100}%`;
@@ -173,7 +174,7 @@ stage.addEventListener('pointermove', (e) => {
   }
   if (drag.axis !== 'x') return;
   pos = drag.start - dx / (stage.clientWidth * 0.42);
-  layout();
+  if (!drag.raf) drag.raf = requestAnimationFrame(() => { if (drag) drag.raf = 0; layout(); });
 });
 stage.addEventListener('pointerup', (e) => {
   if (!drag || e.pointerId !== drag.id) return;
@@ -202,6 +203,9 @@ stage.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
   if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(cur); }
 });
+$('#stageDots').innerHTML = PROJECTS.map((p, i) => `<button type="button" aria-label="${esc(p.name)}" data-dot="${i}"></button>`).join('');
+$('#stageDots').addEventListener('click', (e) => { const b = e.target.closest('[data-dot]'); if (b) { e.stopPropagation(); go(+b.dataset.dot); } });
+$('#stageDots').addEventListener('pointerdown', (e) => e.stopPropagation());
 setAnim(false); layout(); updateInfo(); autoScroll();
 document.fonts?.ready.then(fitTitle);
 
