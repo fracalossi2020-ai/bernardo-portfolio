@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="265 70 940 940" role="img" aria-label="Logo Bernardo Fracalossi">
+  <defs>
+    <linearGradient id="bf-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B3C986"/>
+      <stop offset="1" stop-color="#7F9C5D"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bf-green)" d="M1040 415C1150 470 1200 580 1180 660C1160 760 1090 830 1010 830H585L745 673H955C1040 673 1090 610 1088 545C1087 500 1072 455 1040 415Z"/>
+  <path fill="#F2F1EC" d="M360 117H955A195 195 0 0 1 1092 455L1035 410H975A70 70 0 0 0 975 270H520Q495 270 478 253Z"/>
+  <path fill="#F2F1EC" d="M575 410H1035L895 558H690L283 962L480 518Q515 430 575 410Z"/>
+</svg>

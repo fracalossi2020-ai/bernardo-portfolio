@@ -1,0 +1,13 @@
+{
+  "name": "Bernardo Fracalossi",
+  "short_name": "Bernardo",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0D2118",
+  "theme_color": "#0D2118",
+  "icons": [
+    { "src": "assets/logo-app-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/logo-app-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/logo.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

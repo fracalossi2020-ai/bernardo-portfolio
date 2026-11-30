@@ -1,321 +1,339 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bernardo Moraes — Sistemas, automação e delivery</title>
-<meta name="description" content="Bernardo Moraes: desenvolvedor de sistemas, automações e plataformas de delivery.">
-<link rel="icon" href="data:,">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bernardo Fracalossi · Desenvolvedor de software</title>
+<meta name="description" content="Bernardo Fracalossi, desenvolvedor de software. Sistemas sob medida, sites, lojas online e automações, da primeira conversa até o sistema no ar.">
+<meta name="theme-color" content="#0D2118">
+<meta property="og:title" content="Bernardo Fracalossi · Desenvolvedor de software">
+<meta property="og:description" content="Transformo ideias em soluções digitais.">
+<meta property="og:image" content="assets/logo-app-512.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/logo-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/logo-app-180.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Manrope:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/bernardo.webp">
+<link rel="stylesheet" href="css/style.css?v=20261130e">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Bernardo Fracalossi","jobTitle":"Desenvolvedor de software","sameAs":["https://github.com/fracalossi2020-ai","https://instagram.com/bernardofracalossi"]}
+</script>
 </head>
-<body>
+<body data-theme="dark">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M9.94 15.5a2 2 0 0 0-1.44-1.44l-6.13-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.14a.5.5 0 0 1 .96 0l1.58 6.14a2 2 0 0 0 1.44 1.44l6.14 1.58a.5.5 0 0 1 0 .96l-6.14 1.58a2 2 0 0 0-1.44 1.44l-1.58 6.14a.5.5 0 0 1-.96 0z"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+  <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v2M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.990-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-6 3.5-10 6"/></symbol>
+  <symbol id="i-braces" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5a2 2 0 0 0 2 2h1M16 3h1a2 2 0 0 1 2 2v5a2 2 0 0 0 2 2 2 2 0 0 0-2 2v5a2 2 0 0 1-2 2h-1"/></symbol>
+  <symbol id="i-cursor" viewBox="0 0 24 24"><path d="m4 4 7 17 2.5-7.5L21 11z"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.720-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2v-1.5Z"/><path d="M4 19.5A2 2 0 0 1 6 18h13"/><path d="M11.5 6.5v6M9 9h5"/></symbol><symbol id="i-monitor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol><symbol id="i-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></symbol><symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+</defs></svg>
 
-<!-- LOADER -->
-<div id="loader" class="loader">
-  <canvas id="loaderCanvas" class="loader__canvas"></canvas>
-  <div class="loader__content">
-    <div class="loader__name" id="loaderName">
-      <i>B</i><i>E</i><i>R</i><i>N</i><i>A</i><i>R</i><i>D</i><i>O</i>
-    </div>
-    <div class="loader__bar">
-      <svg class="loader__ring" viewBox="0 0 120 120">
-        <circle cx="60" cy="60" r="54" class="loader__ring-bg"/>
-        <circle cx="60" cy="60" r="54" class="loader__ring-fg" id="loaderRing"/>
-      </svg>
-      <span class="loader__pct" id="loaderPct">0%</span>
-    </div>
-  </div>
-</div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<div class="noise-overlay"></div>
-
-<!-- HEADER -->
-<header class="header" id="header">
-  <div class="container header__inner">
-    <a href="#top" class="logo">
-      <span class="logo__mark">BM</span>
-      <span class="logo__text">Bernardo<em>.dev</em></span>
-    </a>
-    <nav class="nav" id="nav">
-      <a href="#sobre">Sobre</a>
+<header class="nav" id="nav">
+  <div class="nav-pill">
+    <a href="#top" class="brand" aria-label="Bernardo Fracalossi, início"><img class="brand-logo logo-l" src="assets/logo.svg" alt="" width="34" height="34"><img class="brand-logo logo-d" src="assets/logo-escuro.svg" alt="" width="34" height="34"><span>Bernardo Fracalossi</span></a>
+    <nav class="nav-links" aria-label="Seções">
       <a href="#projetos">Projetos</a>
-      <a href="#paradevs">Para devs</a>
-      <a href="#comofunciona">Como funciona</a>
+      <a href="#simulador">Monte seu projeto</a>
+      <a href="#sobre">Sobre</a>
       <a href="#contato">Contato</a>
     </nav>
-    <div class="header__actions">
-      <a href="https://github.com/fracalossi2020-ai" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.38 7.86 10.9.57.1.78-.25.78-.55v-2.17c-3.2.69-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.15v3.19c0 .3.2.65.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
-      </a>
-      <button class="burger" id="burger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <div class="nav-actions">
+      <a class="icon-btn" data-wa href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" width="18" height="18"></a>
+      <a class="icon-btn" href="https://instagram.com/bernardofracalossi" target="_blank" rel="noopener" aria-label="Instagram @bernardofracalossi"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="" width="18" height="18"></a>
+      <a class="btn btn-accent btn-sm nav-cta" data-wa="Olá, Bernardo! Vim pelo seu site e quero pedir um orçamento." href="#" target="_blank" rel="noopener">Pedir orçamento</a>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mmenu"><i></i><i></i></button>
     </div>
+  </div>
+  <div class="mmenu" id="mmenu" hidden>
+    <a href="#projetos">Projetos</a><a href="#simulador">Monte seu projeto</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    <a class="btn btn-accent" data-wa="Olá, Bernardo! Vim pelo seu site e quero pedir um orçamento." href="#" target="_blank" rel="noopener">Pedir orçamento</a>
   </div>
 </header>
 
-<main id="top">
+<main id="conteudo">
 
-  <!-- HERO -->
-  <section class="hero">
-    <canvas id="heroParticles" class="hero__particles"></canvas>
-    <div class="hero__bg" id="heroBg"></div>
-    <div class="container hero__inner">
-      <p class="eyebrow" data-reveal>PRAZER, SOU</p>
-      <h1 class="hero__name shine-text" data-reveal id="heroName">BERNARDO</h1>
-      <p class="hero__desc" data-reveal>
-        e eu construo os sistemas que fazem o seu negócio rodar sozinho — painéis de gestão, automações no WhatsApp/Telegram e plataformas de delivery, do código ao servidor no ar.
-      </p>
-      <div class="hero__actions" data-reveal>
-        <a href="https://wa.me/5531971075127?text=Oi%20Bernardo%2C%20vim%20pelo%20seu%20portf%C3%B3lio!" target="_blank" rel="noopener" class="btn btn--primary magnetic">
-          <span>Solicitar orçamento</span>
-        </a>
-        <a href="#projetos" class="btn btn--ghost">Ver projetos</a>
+<!-- HERO -->
+<section class="hero" id="top" data-theme="dark">
+  <div class="hero-orb" aria-hidden="true"><i class="ring"></i><i class="ring r2"><b></b></i></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <div class="hero-bar in-1">
+    <span class="label"><svg class="ico" aria-hidden="true" style="width:14px;height:14px"><use href="#i-pin"/></svg>Vale do Aço · Atendo todo o Brasil</span>
+  </div>
+
+  <img class="hero-me in-photo" src="assets/bernardo.webp" alt="Bernardo Fracalossi sorrindo, de camiseta preta e braços cruzados" width="900" height="1200" fetchpriority="high">
+
+  <div class="chips" aria-hidden="true">
+    <span class="chip c1"><img src="https://cdn.simpleicons.org/nextdotjs/0D2118" alt="">Next.js</span>
+    <span class="chip c2"><img src="https://cdn.simpleicons.org/typescript/0D2118" alt="">TypeScript</span>
+  </div>
+
+  <div class="hero-left in-2">
+    <span class="avail"><span class="pulse"></span>Disponível para novos projetos</span>
+    <h1 class="hero-name">Bernardo<br><span>Fracalossi</span></h1>
+    <p class="hero-text">Desenvolvo <b>sistemas</b>, <b>sites</b> e <b>automações</b> sob medida para o seu negócio vender mais e trabalhar melhor, da primeira conversa até o projeto no ar.</p>
+    <div class="ctas">
+      <a class="btn btn-accent" data-wa="Olá, Bernardo! Vim pelo seu site e quero conversar sobre um projeto." href="#" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/whatsapp/0D2118" alt="" width="18" height="18">Quero um projeto</a>
+      <a class="btn btn-ghost" href="#projetos">Ver projetos <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    </div>
+  </div>
+
+  <div class="hero-right in-3">
+    <div class="code" aria-hidden="true">
+      <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span>bernardo.ts</span></div>
+      <pre id="heroCode"></pre>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section class="work" id="projetos" data-theme="dark">
+  <div class="stage" id="stage" tabindex="0" aria-roledescription="carrossel" aria-label="Projetos. Use as setas do teclado para navegar e Enter para abrir.">
+    <div class="stage-top">
+      <span class="stage-badge"><img id="stageLogo" src="" alt=""><span><b id="stageName"></b><small id="stageCat"></small></span></span>
+      <span class="stage-count" id="stageCount">01 / 04</span>
+    </div>
+    <div class="stage-inner">
+      <img class="stage-bg" src="assets/bernardo-mao.jpg" alt="" width="1100" height="1363" loading="lazy">
+      <div class="deck" id="deck"></div>
+      <div class="stage-shadow" aria-hidden="true"></div>
+      <div class="stage-hint" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-hand"/></svg> arraste ou role</div>
+    </div>
+    <div class="stage-title" id="stageTitle" aria-hidden="true"></div>
+  </div>
+
+  <div class="work-side">
+    <p class="label reveal">Projetos</p>
+    <h2 class="reveal">O que eu já <em>construí</em></h2>
+    <p class="sec-lead reveal">Arraste os cards na minha mão, use a rolagem do mouse ou as setas. Toque no card da frente para entrar no site.</p>
+    <ol class="plist" id="plist"></ol>
+    <div class="pinfo" id="pinfo" aria-live="polite"></div>
+    <div class="pnav">
+      <button class="round" id="carPrev" aria-label="Projeto anterior"><svg class="ico" aria-hidden="true"><use href="#i-arrow-l"/></svg></button>
+      <button class="round" id="carNext" aria-label="Próximo projeto"><svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></button>
+      <div class="pbar"><i id="pbar"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTÚDIO -->
+<section class="sec" id="simulador" data-theme="light">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="label reveal">Estúdio</p>
+        <h2 class="reveal">Monte seu projeto <em>em tempo real</em></h2>
       </div>
+      <p class="sec-lead reveal">Escolha tipo, recursos, cor, estilo, fonte e tema. Veja no computador ou no celular, em tela cheia, e mande o pedido pronto para o meu WhatsApp.</p>
+    </div>
 
-      <div class="hero__photo-wrap" data-reveal>
-        <div class="hero__photo tilt-card" id="heroPhotoTilt">
-          <div class="hero__photo-glow"></div>
-          <img src="assets/foto.jpg" alt="Foto de Bernardo Moraes" class="hero__photo-img" id="heroPhotoImg">
-          <span class="hero__photo-fallback" id="heroPhotoFallback">BM</span>
+    <div class="studio reveal" id="studio">
+      <div class="st-controls">
+        <div class="st-group">
+          <span class="st-label"><b>01</b> Tipo de projeto</span>
+          <div class="st-types" id="simTypes" role="radiogroup" aria-label="Tipo de projeto"></div>
         </div>
-        <div class="hero__tag hero__tag--1">deploy ok ✓</div>
-        <div class="hero__tag hero__tag--2">bot online</div>
-      </div>
-    </div>
-    <div class="hero__marquee" aria-hidden="true">
-      <div class="hero__marquee-track">
-        <span>Sistemas sob medida</span><span>•</span><span>Automação no WhatsApp</span><span>•</span>
-        <span>Plataformas de delivery</span><span>•</span><span>Bots de afiliados</span><span>•</span>
-        <span>Dashboards &amp; relatórios</span><span>•</span><span>Deploy &amp; hospedagem</span><span>•</span>
-        <span>Sistemas sob medida</span><span>•</span><span>Automação no WhatsApp</span><span>•</span>
-        <span>Plataformas de delivery</span><span>•</span><span>Bots de afiliados</span><span>•</span>
-        <span>Dashboards &amp; relatórios</span><span>•</span><span>Deploy &amp; hospedagem</span><span>•</span>
-      </div>
-    </div>
-    <div class="scroll-cue"><span></span>role</div>
-  </section>
-
-  <!-- O QUE EU FAÇO -->
-  <section class="services">
-    <div class="container">
-      <span class="section-kicker" data-reveal>[ 00 ] O QUE EU FAÇO</span>
-      <h2 class="section-title" data-reveal>Três formas de colocar seu negócio pra rodar sozinho.</h2>
-      <p class="services__lead" data-reveal>Não vendo "site institucional". Construo a ferramenta que roda o dia a dia do seu negócio — e você vê funcionando antes de pagar a última parcela.</p>
-
-      <div class="services__grid">
-        <div class="services__card" data-reveal>
-          <div class="services__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 14h3"/></svg>
+        <div class="st-group">
+          <span class="st-label"><b>02</b> Recursos</span>
+          <div class="st-feats" id="simFeats"></div>
+        </div>
+        <label class="st-group">
+          <span class="st-label"><b>03</b> Nome do negócio</span>
+          <input class="st-input" id="simName" maxlength="32" placeholder="Ex.: Padaria Pão Quente" autocomplete="organization">
+        </label>
+        <div class="st-group">
+          <span class="st-label"><b>04</b> Cor da marca</span>
+          <div class="st-colors" id="simColors" role="radiogroup" aria-label="Cor da marca"></div>
+        </div>
+        <div class="st-group">
+          <span class="st-label"><b>05</b> Estilo</span>
+          <div class="st-seg" id="simStyles" role="radiogroup" aria-label="Estilo do visual"></div>
+        </div>
+        <div class="st-row">
+          <div class="st-group">
+            <span class="st-label"><b>06</b> Fonte</span>
+            <div class="st-seg st-fonts" id="simFonts" role="radiogroup" aria-label="Fonte dos títulos"></div>
           </div>
-          <span class="services__num">01</span>
-          <h3>Sistemas de gestão</h3>
-          <p>Painel único pra controlar financeiro, clientes, pedidos e relatórios — sem planilha solta, sem papel. É o caso do <strong>CondoFlow</strong> (condomínios) e do <strong>Nexo</strong> (restaurantes e delivery).</p>
-        </div>
-        <div class="services__card" data-reveal>
-          <div class="services__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12a8 8 0 0 1 14.9-4M20 12a8 8 0 0 1-14.9 4"/><path d="M15 4h4v4M9 20H5v-4"/></svg>
+          <div class="st-group">
+            <span class="st-label"><b>07</b> Tema</span>
+            <div class="st-seg st-theme" id="simTheme" role="radiogroup" aria-label="Tema claro ou escuro">
+              <button type="button" role="radio" data-theme-opt="light" aria-checked="true" aria-label="Claro"><svg class="ico" aria-hidden="true"><use href="#i-sun"/></svg></button>
+              <button type="button" role="radio" data-theme-opt="dark" aria-checked="false" aria-label="Escuro"><svg class="ico" aria-hidden="true"><use href="#i-moon"/></svg></button>
+            </div>
           </div>
-          <span class="services__num">02</span>
-          <h3>Automação &amp; bots</h3>
-          <p>Scripts que trabalham 24h: monitoram promoções, respondem no WhatsApp/Telegram e postam sozinhos. É o que faz o <strong>Nexo Afiliados</strong> rodar em 13 lojas sem eu tocar em nada.</p>
         </div>
-        <div class="services__card" data-reveal>
-          <div class="services__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11l18-7-7 18-2-8-8-3z"/></svg>
-          </div>
-          <span class="services__num">03</span>
-          <h3>Plataformas de delivery</h3>
-          <p>Loja online própria, sem taxa de marketplace: cardápio, carrinho, pagamento e portal do parceiro, como no <strong>Food Court</strong>.</p>
+        <div class="st-actions">
+          <button class="st-run" id="simRun" type="button"><svg class="ico" aria-hidden="true"><use href="#i-rocket"/></svg><span>Gerar projeto</span></button>
+          <a class="st-send" id="simSend" href="#" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/whatsapp/0D2118" alt="" width="18" height="18">Enviar pedido</a>
         </div>
       </div>
 
-      <div class="tags" data-reveal>
-        <span>Backend</span><span>Automação</span><span>UI/UX</span><span>Cloud</span><span>Deploy</span>
+      <div class="st-stage">
+        <div class="st-top">
+          <span class="st-status" id="simStatusBox"><i></i><span id="simStatus">pronto para criar</span></span>
+          <span class="st-url"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg><span id="simUrl">seunegocio.com.br</span></span>
+          <span class="st-pct" id="simPct">0%</span>
+          <span class="st-tools">
+            <button type="button" class="st-tool on" data-device="desktop" aria-label="Ver no computador"><svg class="ico" aria-hidden="true"><use href="#i-monitor"/></svg></button>
+            <button type="button" class="st-tool" data-device="phone" aria-label="Ver no celular"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></button>
+            <button type="button" class="st-tool" id="simFull" aria-label="Tela cheia"><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg></button>
+          </span>
+        </div>
+        <div class="st-screen-wrap"><div class="st-screen" id="simScreen"></div></div>
+        <div class="st-term" id="simTerm" aria-live="polite"></div>
+        <div class="st-progress"><i id="simBar"></i></div>
       </div>
     </div>
-  </section>
+    <p class="sim-note reveal">Rascunho ilustrativo. O projeto real é desenhado junto com você.</p>
+  </div>
+</section>
 
-  <!-- SOBRE -->
-  <section class="about" id="sobre">
-    <div class="container about__grid">
-      <div data-reveal>
-        <span class="section-kicker">[ 01 ] SOBRE</span>
-        <h2 class="section-title">Quem programa o sistema é quem sobe ele no ar.</h2>
-      </div>
-      <div class="about__text" data-reveal>
-        <p>Eu sou o Bernardo. Desenvolvo sistemas de gestão, automações e plataformas de delivery do zero — pensando em como a rotina do negócio realmente acontece, não em como seria "bonito no papel".</p>
-        <p>Já construí sistemas para condomínios, restaurantes e afiliados: do painel administrativo ao bot que atende no WhatsApp, passando pelo deploy em produção.</p>
-        <p>Trabalho sozinho em cada projeto, do briefing ao ar, o que significa menos ruído e mais entrega.</p>
-        <ul class="about__list">
-          <li>Desenvolvedor full-stack + automação</li>
-          <li>Projetos sob medida, do zero ao deploy</li>
-        </ul>
-      </div>
+<!-- SOBRE -->
+<section class="sec" id="sobre" data-theme="dark">
+  <div class="wrap about">
+    <div class="about-l">
+      <p class="label reveal">Sobre mim</p>
+      <h2 class="about-title reveal">Excelência como <em>forma de servir</em></h2>
+      <figure class="verse reveal">
+        <span class="verse-num" aria-hidden="true">3:23</span>
+        <span class="verse-mark" aria-hidden="true">“</span>
+        <blockquote><p>Tudo o que fizerem, façam <mark>de todo o coração</mark>, como para o Senhor.</p></blockquote>
+        <figcaption>
+          <span class="verse-ref"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg>Colossenses 3:23</span>
+          <span class="verse-note">O versículo que guia o meu trabalho</span>
+        </figcaption>
+      </figure>
     </div>
-  </section>
+    <div class="about-r">
+      <p class="about-lead reveal">Tenho 19 anos e sou desenvolvedor de software. Sou cristão, e a minha fé molda a forma como eu trabalho: com <b>honestidade</b>, <b>compromisso</b> e o desejo de entregar <b>excelência</b> em cada detalhe.</p>
+      <p class="reveal">Desenvolvo sistemas, sites e automações para negócios reais, de restaurantes a condomínios e mobilidade urbana. Gosto de entender a rotina de quem vai usar o sistema antes de escrever a primeira linha de código. Acredito que um trabalho bem feito também é uma forma de cuidar das pessoas.</p>
+      <p class="reveal">Sou noivo da Emily Gandra, minha parceira de vida e o meu maior incentivo.</p>
+      <ul class="values vc">
+        <li class="reveal"><span class="v-ico"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span><span class="v-n">01</span><b>Excelência</b><span class="v-t">Cuidado com cada detalhe, do código à experiência de uso.</span></li>
+        <li class="reveal"><span class="v-ico"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span><span class="v-n">02</span><b>Honestidade</b><span class="v-t">Prazos e escopo combinados de forma clara, sem surpresas.</span></li>
+        <li class="reveal"><span class="v-ico"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="v-n">03</span><b>Proximidade</b><span class="v-t">Você fala direto comigo, do início ao fim.</span></li>
+      </ul>
+    </div>
+  </div>
 
-  <!-- PROJETOS -->
-  <section class="projects" id="projetos">
-    <div class="container">
-      <span class="section-kicker" data-reveal>[ 02 ] PROJETOS</span>
-      <h2 class="section-title" data-reveal>Sistemas no ar, rodando de verdade.</h2>
+  <div class="wrap process">
+    <div class="process-head reveal">
+      <div>
+        <p class="label">Como eu trabalho</p>
+        <h3>Da primeira conversa <em>ao projeto no ar</em></h3>
+      </div>
+      <a class="btn btn-accent" data-wa="Olá, Bernardo! Vim pelo seu site e quero começar um projeto." href="#" target="_blank" rel="noopener">Começar pela conversa <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    </div>
+    <ol class="steps reveal">
+      <li><span class="s-ico"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="s-n">Etapa 01</span><b>Conversa</b><p>Você me conta a ideia e eu entendo a rotina do seu negócio.</p></li>
+      <li><span class="s-ico"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></span><span class="s-n">Etapa 02</span><b>Proposta</b><p>Escopo, prazo e valor combinados com clareza antes de começar.</p></li>
+      <li><span class="s-ico"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></span><span class="s-n">Etapa 03</span><b>Desenvolvimento</b><p>Você acompanha o andamento e vê o projeto ganhando forma.</p></li>
+      <li><span class="s-ico"><svg class="ico" aria-hidden="true"><use href="#i-rocket"/></svg></span><span class="s-n">Etapa 04</span><b>Entrega</b><p>Publico o projeto no ar e mostro como usar cada parte.</p></li>
+    </ol>
+  </div>
+</section>
 
-      <div class="projects__grid">
-        <a class="card tilt-card" data-reveal href="https://condoflow-production-ee05.up.railway.app/" target="_blank" rel="noopener">
-          <div class="card__glow"></div>
-          <span class="card__tag">Gestão condominial</span>
-          <h3 class="card__title">CondoFlow</h3>
-          <p class="card__desc">Plataforma completa pra síndicos e moradores: financeiro, reservas de áreas comuns, avisos, documentos e chamados de manutenção em um só lugar.</p>
-          <span class="card__link">Ver projeto →</span>
+<!-- CONTATO -->
+<section class="sec contact-sec" id="contato" data-theme="light">
+  <div class="decor" id="decor" aria-hidden="true"></div>
+  <div class="wrap contact">
+    <div>
+      <p class="label reveal">Contato</p>
+      <h2 class="reveal">Tem uma ideia? <em>Vamos tirar do papel.</em></h2>
+      <p class="sec-lead reveal">Me conte o que você precisa. Eu respondo pessoalmente.</p>
+      <div class="channels reveal">
+        <a class="channel" data-wa href="#" target="_blank" rel="noopener">
+          <span class="ch-ico" style="--c:#25D366"><img src="https://cdn.simpleicons.org/whatsapp/FFFFFF" alt="" width="22" height="22"></span>
+          <span><b>WhatsApp <em class="online">online</em></b><small>(31) 97107-5127</small></span>
+          <i><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></i>
         </a>
-
-        <a class="card tilt-card" data-reveal href="https://nexobg.com.br/" target="_blank" rel="noopener">
-          <div class="card__glow"></div>
-          <span class="card__tag">Gestão de delivery</span>
-          <h3 class="card__title">Nexo</h3>
-          <p class="card__desc">Painel de gestão pra restaurantes e delivery: cardápio digital, pedidos (até pelo WhatsApp), clientes, financeiro e relatórios — sem comissão sobre as vendas.</p>
-          <span class="card__link">Ver projeto →</span>
+        <a class="channel" href="https://instagram.com/bernardofracalossi" target="_blank" rel="noopener">
+          <span class="ch-ico" style="--c:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)"><img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" width="22" height="22"></span>
+          <span><b>Instagram</b><small>@bernardofracalossi</small></span>
+          <i><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></i>
         </a>
-
-        <a class="card tilt-card" data-reveal href="https://foodcourt.nexobg.com.br/" target="_blank" rel="noopener">
-          <div class="card__glow"></div>
-          <span class="card__tag">Marketplace de comida</span>
-          <h3 class="card__title">Food Court</h3>
-          <p class="card__desc">Plataforma de delivery onde o cliente escolhe restaurante, monta o carrinho e finaliza o pedido — com portal próprio pra cada restaurante parceiro.</p>
-          <span class="card__link">Ver projeto →</span>
-        </a>
-
-        <a class="card tilt-card" data-reveal href="https://nexoafiliados.com/" target="_blank" rel="noopener">
-          <div class="card__glow"></div>
-          <span class="card__tag">Automação / bot</span>
-          <h3 class="card__title">Nexo Afiliados</h3>
-          <p class="card__desc">Bot que monitora grupos de WhatsApp e canais do Telegram, troca o link da oferta pelo seu de afiliado e posta automaticamente com foto e preço — 13 lojas suportadas.</p>
-          <span class="card__link">Ver projeto →</span>
-        </a>
-
-        <a class="card card--cta tilt-card" data-reveal href="https://wa.me/5531971075127?text=Oi%20Bernardo%2C%20quero%20um%20sistema%20pro%20meu%20negócio!" target="_blank" rel="noopener">
-          <div class="card__glow"></div>
-          <h3 class="card__title">O próximo pode ser o seu.</h3>
-          <p class="card__desc">Tem um negócio que precisa de um sistema ou automação? Vamos conversar.</p>
-          <span class="card__link card__link--cta">Pedir orçamento →</span>
+        <a class="channel" href="https://github.com/fracalossi2020-ai" target="_blank" rel="noopener">
+          <span class="ch-ico" style="--c:#181717"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" width="22" height="22"></span>
+          <span><b>GitHub</b><small>fracalossi2020-ai</small></span>
+          <i><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></i>
         </a>
       </div>
     </div>
-  </section>
-
-  <!-- PARA DEVS -->
-  <section class="fordevs" id="paradevs">
-    <div class="fordevs__aurora"></div>
-    <div class="container">
-      <div class="fordevs__top" data-reveal>
-        <span class="fordevs__lead">É dev? Conheça os efeitos que uso nas minhas interfaces.</span>
-        <div class="fordevs__top-links">
-          <a href="https://github.com/fracalossi2020-ai" target="_blank" rel="noopener" class="chip-link">GitHub ↗</a>
-          <a href="#projetos" class="chip-link chip-link--solid">Ver em produção ↗</a>
+    <form class="form reveal" id="form" novalidate>
+      <div class="form-head"><img src="assets/logo-escuro.svg" alt="" width="30" height="30"><span><b>Nova mensagem</b><small>Respondo pessoalmente pelo WhatsApp</small></span></div>
+      <label class="field"><span>Seu nome</span><input class="input" name="nome" autocomplete="name" required placeholder="Como posso te chamar?"></label>
+      <fieldset class="field">
+        <legend>Tipo de projeto</legend>
+        <div class="pills">
+          <label><input type="radio" name="tipo" value="Sistema" checked><span>Sistema</span></label>
+          <label><input type="radio" name="tipo" value="Site"><span>Site</span></label>
+          <label><input type="radio" name="tipo" value="Loja ou cardápio"><span>Loja</span></label>
+          <label><input type="radio" name="tipo" value="Automação"><span>Automação</span></label>
         </div>
-      </div>
+      </fieldset>
+      <label class="field"><span>Conte sobre a ideia</span><textarea class="input" name="msg" rows="4" required placeholder="O que você quer construir?"></textarea></label>
+      <button class="btn btn-accent btn-block" type="submit"><img src="https://cdn.simpleicons.org/whatsapp/E9F6C4" alt="" width="18" height="18">Enviar pelo WhatsApp</button>
+      <p class="form-note" id="formNote">A mensagem abre pronta no WhatsApp. É só tocar em enviar.</p>
+    </form>
+  </div>
 
-      <div class="fordevs__showcase" data-reveal>
-        <h2 class="fordevs__word shine-text" id="fxWord">Brilho</h2>
-        <div class="fordevs__showcase-meta">
-          <span id="fxWordLabel">brilho no texto</span>
-          <span class="fordevs__showcase-counter"><em id="fxWordIndex">01</em>/10 · para devs</span>
-        </div>
-      </div>
-
-      <div class="fx-strip" data-reveal>
-        <div class="fx-strip__track">
-          <div class="fx-chip"><span class="fx-chip__n">01</span><span class="fx-glow">Aa</span></div>
-          <div class="fx-chip"><span class="fx-chip__n">02</span><span class="fx-scramble" id="fxScramble">BM</span></div>
-          <div class="fx-chip"><span class="fx-chip__n">03</span><span class="fx-rise" id="fxRise"></span></div>
-          <div class="fx-chip"><span class="fx-chip__n">04</span><span class="fx-type" id="fxType"></span><span class="fx-type__cursor">|</span></div>
-          <div class="fx-chip"><span class="fx-chip__n">05</span><button class="fx-magnet magnetic">hover</button></div>
-          <div class="fx-chip"><span class="fx-chip__n">06</span><div class="fx-rotor"><span>borda</span></div></div>
-          <div class="fx-chip fx-chip--glowcard tilt-card"><span class="fx-chip__n">07</span><div class="card__glow"></div><span>cartão</span></div>
-          <div class="fx-chip"><span class="fx-chip__n">08</span><div class="fx-tilt3d tilt-card"><span>tilt 3D</span></div></div>
-          <div class="fx-chip fx-chip--aurora"><span class="fx-chip__n">09</span><span>aurora</span></div>
-          <div class="fx-chip"><span class="fx-chip__n">10</span><span>scroll ↓</span></div>
-        </div>
-      </div>
-
-      <ol class="fx-list" data-reveal>
-        <li><span>01</span>Brilho no texto <em>(text shimmer)</em></li>
-        <li><span>02</span>Letras embaralhando <em>(letter scramble)</em></li>
-        <li><span>03</span>Revelar palavras <em>(word reveal)</em></li>
-        <li><span>04</span>Máquina de escrever <em>(typewriter)</em></li>
-        <li><span>05</span>Botão magnético <em>(magnetic button)</em></li>
-        <li><span>06</span>Borda girando <em>(rotating border)</em></li>
-        <li><span>07</span>Cartão com brilho <em>(glow card)</em></li>
-        <li><span>08</span>Inclinar em 3D <em>(3D tilt)</em></li>
-        <li><span>09</span>Fundo aurora <em>(aurora background)</em></li>
-        <li><span>10</span>Revelar no scroll <em>(scroll reveal)</em></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- COMO FUNCIONA -->
-  <section class="how" id="comofunciona">
-    <div class="container">
-      <span class="section-kicker" data-reveal>[ 04 ] COMO FUNCIONA</span>
-      <h2 class="section-title" data-reveal>Da primeira mensagem ao sistema no ar.</h2>
-
-      <div class="how__steps">
-        <div class="how__step" data-reveal>
-          <span class="how__step-num">01</span>
-          <h3>A conversa</h3>
-          <p>Você me conta como o seu negócio funciona hoje e onde trava. Eu mapeio o que pode ser automatizado.</p>
-        </div>
-        <div class="how__step" data-reveal>
-          <span class="how__step-num">02</span>
-          <h3>A construção</h3>
-          <p>Monto o sistema por partes, te mostrando telas e fluxos reais conforme avança — sem surpresa no final.</p>
-        </div>
-        <div class="how__step" data-reveal>
-          <span class="how__step-num">03</span>
-          <h3>No ar</h3>
-          <p>Testamos junto, subo em produção com domínio próprio e fico disponível pra ajustes e manutenção.</p>
-        </div>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span class="brand"><img class="brand-logo" src="assets/logo-escuro.svg" alt="" width="30" height="30"><span>Bernardo Fracalossi</span></span>
+      <span class="muted">© 2026 · Desenvolvedor de software</span>
+      <div class="foot-links">
+        <a data-wa href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/bernardofracalossi" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://github.com/fracalossi2020-ai" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
-  </section>
-
-  <!-- CONTATO -->
-  <section class="contact" id="contato">
-    <div class="container contact__grid">
-      <div data-reveal>
-        <span class="section-kicker">[ 05 ] CONTATO</span>
-        <h2 class="section-title">Tem uma ideia? Bora tirar do papel.</h2>
-        <p class="contact__desc">Me manda uma mensagem contando o que você precisa — sistema, automação ou plataforma — e eu te respondo com os próximos passos.</p>
-        <div class="contact__links">
-          <a href="https://wa.me/5531971075127" target="_blank" rel="noopener" class="contact__link">
-            <span>WhatsApp</span><strong>(31) 97107-5127</strong>
-          </a>
-          <a href="https://github.com/fracalossi2020-ai" target="_blank" rel="noopener" class="contact__link">
-            <span>GitHub</span><strong>fracalossi2020-ai</strong>
-          </a>
-        </div>
-      </div>
-      <a href="https://wa.me/5531971075127?text=Oi%20Bernardo%2C%20quero%20falar%20sobre%20um%20projeto!" target="_blank" rel="noopener" class="contact__cta tilt-card" data-reveal>
-        <div class="card__glow"></div>
-        <span class="contact__cta-eyebrow">Resposta rápida</span>
-        <h3>Conversar no WhatsApp</h3>
-        <p>Clique e já abre a conversa direto comigo.</p>
-        <span class="card__link">Chamar agora →</span>
-      </a>
-    </div>
-  </section>
+  </footer>
+</section>
 
 </main>
 
-<footer class="footer">
-  <div class="container footer__inner">
-    <span>© <span id="year"></span> Bernardo Moraes — sistemas &amp; automação.</span>
-    <a href="#top" class="footer__top">Voltar ao topo ↑</a>
-  </div>
-</footer>
+<a class="wa-float" data-wa href="#" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><img src="https://cdn.simpleicons.org/whatsapp/FFFFFF" alt="" width="26" height="26"></a>
 
-<script src="js/script.js"></script>
+<!-- DETALHES DO PROJETO -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="modal-bg" data-close></div>
+  <article class="modal-card">
+    <div class="modal-top">
+      <button class="btn btn-ghost btn-sm" data-close><svg class="ico" aria-hidden="true"><use href="#i-arrow-l"/></svg> Voltar aos projetos</button>
+      <img class="modal-logo" src="assets/logo.svg" alt="" width="30" height="30">
+      <div class="modal-steps">
+        <button class="round round-sm" id="mPrev" aria-label="Projeto anterior"><svg class="ico" aria-hidden="true"><use href="#i-arrow-l"/></svg></button>
+        <button class="round round-sm" id="mNext" aria-label="Próximo projeto"><svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></button>
+      </div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </article>
+</div>
+
+<script type="module" src="js/main.js?v=20261130e"></script>
 </body>
 </html>
