@@ -84,7 +84,9 @@ export const PROJECTS = [
     category: 'Gestão condominial',
     logo: 'assets/condoflow-logo.png',
     frame: 'condoflow · gestão condominial',
+    full: 'assets/condoflow-full.jpg',
     images: [
+      { src: 'assets/condoflow-painel-app.jpg', alt: 'Painel do síndico no CondoFlow, com saldo, receitas, inadimplência e chamados' },
       { src: 'assets/condoflow-hero.jpg', alt: 'Imagem de capa do CondoFlow' },
       { src: 'assets/condoflow-painel.jpg', alt: 'Imagem de divulgação do CondoFlow: síndica usando o app no celular' },
     ],

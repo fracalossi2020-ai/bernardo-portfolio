@@ -1,4 +1,4 @@
-import { PROJECTS, SKILLS, SIM, SIM_COLORS, SIM_STYLES, SIM_FONTS, wa, DEFAULT_MSG } from './data.js?v=20261130e';
+import { PROJECTS, SKILLS, SIM, SIM_COLORS, SIM_STYLES, SIM_FONTS, wa, DEFAULT_MSG } from './data.js?v=20261130j';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -22,6 +22,9 @@ $$('main [data-theme]').forEach((s) => themeIO.observe(s));
 
 /* ---------- menu ---------- */
 const nav = $('#nav'), navLinks = $$('.nav-links a'), waFloat = $('.wa-float');
+// botão flutuante some na área de contato (lá já tem WhatsApp) para não cobrir nada
+let inContact = false;
+new IntersectionObserver((es) => { inContact = es[0].isIntersecting; waFloat.classList.toggle('away', inContact); }, { threshold: 0.05 }).observe($('#contato'));
 const sections = ['projetos', 'simulador', 'sobre', 'contato'].map((id) => document.getElementById(id));
 let lastY = scrollY;
 function onScroll() {
@@ -523,3 +526,67 @@ const io = new IntersectionObserver((es) => es.forEach((e) => {
   if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
 }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 $$('.reveal').forEach((el) => io.observe(el));
+
+/* ---------- projetos: o palco escuro some suavemente ao sair (sem mancha sobre o fundo claro) ---------- */
+(() => {
+  const st = document.getElementById('stage'), work = document.getElementById('projetos');
+  if (!st || !work) return;
+  let tick = false;
+  const upd = () => {
+    tick = false;
+    const vh = innerHeight, b = work.getBoundingClientRect().bottom;
+    const o = Math.max(0, Math.min(1, (b - vh * 0.62) / (vh * 0.38)));
+    st.style.opacity = o.toFixed(3);
+    st.style.visibility = o === 0 ? 'hidden' : '';
+  };
+  addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
+  addEventListener('resize', upd);
+  upd();
+})();
+
+/* ---------- estúdio: abas e exemplos prontos ---------- */
+(() => {
+  const tabs = $$('[data-tab]'), panes = $$('.st-pane');
+  tabs.forEach((b) => b.addEventListener('click', () => {
+    tabs.forEach((x) => x.setAttribute('aria-selected', x === b));
+    panes.forEach((p) => { p.hidden = p.dataset.pane !== b.dataset.tab; });
+  }));
+  const PRE = {
+    restaurante: { type: 'loja', feats: ['Carrinho', 'Pagamento por Pix', 'Pedidos no WhatsApp', 'Entrega por região'], name: 'Cantina da Praça', color: 2, style: 'ousado', font: 'moderna', theme: 'light' },
+    clinica: { type: 'site', feats: ['Botão de WhatsApp', 'Agendamento', 'Depoimentos', 'Mapa e endereço'], name: 'Clínica Bem Viver', color: 5, style: 'elegante', font: 'classica', theme: 'light' },
+    moda: { type: 'loja', feats: ['Carrinho', 'Cupons', 'Pagamento por Pix'], name: 'Ateliê Flor', color: 6, style: 'minimal', font: 'classica', theme: 'light' },
+    escritorio: { type: 'sistema', feats: ['Cadastro de clientes', 'Financeiro', 'Relatórios', 'Agenda'], name: 'Escritório Prime', color: 1, style: 'moderno', font: 'suave', theme: 'dark' },
+  };
+  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+  const random = () => {
+    const type = pick(Object.keys(SIM)), all = SIM[type].features;
+    return { type, feats: all.filter(() => Math.random() > 0.45).slice(0, 4), name: pick(['Café Aurora', 'Studio Vértice', 'Pet Feliz', 'Doce Encanto', 'Oficina Max', 'Bella Pele']), color: Math.floor(Math.random() * SIM_COLORS.length), style: pick(SIM_STYLES).id, font: pick(SIM_FONTS).id, theme: Math.random() > 0.6 ? 'dark' : 'light' };
+  };
+  const mark = (sel, attr, val) => $$(sel).forEach((x) => x.setAttribute('aria-checked', x.getAttribute(attr) === String(val)));
+  $('#simPresets').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-preset]'); if (!b || building) return;
+    const c = b.dataset.preset === 'random' ? random() : PRE[b.dataset.preset];
+    Object.assign(sim, { type: c.type, feats: new Set(c.feats), name: c.name, color: c.color, style: c.style, font: c.font, theme: c.theme });
+    elName.value = c.name;
+    mark('#simTypes [data-type]', 'data-type', c.type);
+    mark('#simColors [data-c]', 'data-c', c.color);
+    mark('#simStyles [data-style]', 'data-style', c.style);
+    mark('#simFonts [data-font]', 'data-font', c.font);
+    mark('#simTheme [data-theme-opt]', 'data-theme-opt', c.theme);
+    $$('#simPresets [data-preset]').forEach((x) => x.classList.toggle('on', x === b));
+    renderFeats();
+    build();
+  });
+})();
+
+/* ---------- início: leve movimento com o mouse (computador) ---------- */
+(() => {
+  if (reduce || !matchMedia('(pointer:fine)').matches) return;
+  const hero = $('#top'); let raf = 0, x = 0, y = 0;
+  hero.addEventListener('pointermove', (e) => {
+    const r = hero.getBoundingClientRect();
+    x = (e.clientX - r.left) / r.width - 0.5; y = (e.clientY - r.top) / r.height - 0.5;
+    if (!raf) raf = requestAnimationFrame(() => { raf = 0; hero.style.setProperty('--mx', x.toFixed(3)); hero.style.setProperty('--my', y.toFixed(3)); });
+  });
+  hero.addEventListener('pointerleave', () => { hero.style.setProperty('--mx', 0); hero.style.setProperty('--my', 0); });
+})();
