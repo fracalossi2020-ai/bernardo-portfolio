@@ -39,29 +39,33 @@ const setMenu = (open) => { burger.setAttribute('aria-expanded', open); mmenu.hi
 burger.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
 $$('a', mmenu).forEach((a) => a.addEventListener('click', () => setMenu(false)));
 
-/* ---------- palavra que muda atrás da foto ---------- */
+/* ---------- conversa de exemplo no início ---------- */
 (() => {
-  const code = $('#heroCode');
-  const lines = [
-    ['c', '// o que eu entrego'],
-    ['', '<k>const</k> projeto = {'],
-    ['', '  cliente: <s>"você"</s>,'],
-    ['', '  foco: <s>"resultado"</s>,'],
-    ['', '  padrão: <s>"excelência"</s>,'],
-    ['', '};'],
-    ['', '<f>deploy</f>(projeto);'],
-    ['ok', '✓ projeto no ar'],
+  const box = $('#heroChat');
+  const talks = [
+    ['Oi! Perco muitos pedidos no WhatsApp, não dou conta de responder todo mundo.', 'Dá pra resolver! Monto um cardápio online: o cliente escolhe, paga e o pedido chega organizado pra você.'],
+    ['Meu negócio quase não tem presença na internet.', 'Crio um site profissional com seus serviços, fotos e um botão direto pro seu WhatsApp.'],
+    ['Controlo tudo em planilha e papel, vive dando erro.', 'Faço um sistema sob medida: clientes, financeiro e relatórios num lugar só.'],
   ];
-  const full = lines.map(([c, h]) => `<span class="ln ${c}">${h}</span>`);
-  if (reduce) { code.innerHTML = full.join(''); return; }
-  // código digitado linha a linha
-  let n = 0;
-  const step = () => {
-    code.innerHTML = full.slice(0, n).join('') + (n < full.length ? '<span class="ln cur"><i class="caret"></i></span>' : '');
-    n++;
-    setTimeout(n > full.length ? () => { n = 0; step(); } : step, n > full.length ? 5200 : 420);
-  };
-  setTimeout(step, 900);
+  const bubble = (who, text, time) => `<div class="bb ${who}">${esc(text)}<small>${time}${who === 'me' ? ' ✓✓' : ''}</small></div>`;
+  if (reduce) { box.innerHTML = bubble('them', talks[0][0], '09:41') + bubble('me', talks[0][1], '09:42'); return; }
+  let k = 0;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  (async function loop() {
+    for (;;) {
+      const [q, a] = talks[k % talks.length]; k++;
+      box.innerHTML = '';
+      await wait(500);
+      box.insertAdjacentHTML('beforeend', bubble('them', q, '09:41'));
+      await wait(1100);
+      box.insertAdjacentHTML('beforeend', '<div class="bb me typing"><i></i><i></i><i></i></div>');
+      await wait(1500);
+      box.lastElementChild.remove();
+      box.insertAdjacentHTML('beforeend', bubble('me', a, '09:42'));
+      await wait(5200);
+      box.classList.add('out'); await wait(400); box.classList.remove('out');
+    }
+  })();
 })();
 
 /* ---------- moldura de navegador (cards e detalhes) ---------- */
@@ -493,13 +497,24 @@ if ($('#stack')) $('#stack').innerHTML = SKILLS.map((s) => `<div class="stack-co
 })();
 
 /* ---------- formulário de contato ---------- */
+let lastNeed = '';
+$('#needs').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-tipo]'); if (!b) return;
+  const f = $('#form');
+  $$('[data-tipo]', $('#needs')).forEach((x) => x.setAttribute('aria-pressed', x === b));
+  const r = f.querySelector(`input[name="tipo"][value="${b.dataset.tipo}"]`); if (r) r.checked = true;
+  if (!f.msg.value.trim() || f.msg.value === lastNeed) { f.msg.value = b.dataset.msg; lastNeed = b.dataset.msg; }
+  f.classList.remove('flash'); void f.offsetWidth; f.classList.add('flash');
+  if (innerWidth < 980) f.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  (f.nome.value.trim() ? f.msg : f.nome).focus({ preventScroll: true });
+});
 $('#form').addEventListener('submit', (e) => {
   e.preventDefault();
   const f = e.target, nome = f.nome.value.trim(), msg = f.msg.value.trim();
   f.nome.classList.toggle('err', !nome); f.msg.classList.toggle('err', !msg);
   const note = $('#formNote');
   if (!nome || !msg) { note.textContent = 'Preencha seu nome e conte um pouco da ideia.'; (nome ? f.msg : f.nome).focus(); return; }
-  window.open(wa(`Olá, Bernardo! Vim pelo seu site.\n\nMeu nome é ${nome}.\nTipo de projeto: ${f.tipo.value}\n\n${msg}`), '_blank', 'noopener');
+  window.open(wa(`Olá, Bernardo! Vim pelo seu site.\n\nMeu nome é ${nome}.\nO que preciso: ${f.tipo.value}\n\n${msg}`), '_blank', 'noopener');
   note.textContent = 'Abrimos o WhatsApp com a sua mensagem. É só enviar!';
 });
 

@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Manrope:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/bernardo.webp">
-<link rel="stylesheet" href="css/style.css?v=20261130f">
+<link rel="stylesheet" href="css/style.css?v=20261130g">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Bernardo Fracalossi","jobTitle":"Desenvolvedor de software","sameAs":["https://github.com/fracalossi2020-ai","https://instagram.com/bernardofracalossi"]}
 </script>
@@ -78,7 +78,11 @@
 
 <!-- HERO -->
 <section class="hero" id="top" data-theme="dark">
-  <div class="hero-orb" aria-hidden="true"><i class="ring"></i><i class="ring r2"><b></b></i></div>
+  <svg class="hero-mark" viewBox="265 70 940 940" aria-hidden="true">
+    <path class="mk-g" d="M1040 415C1150 470 1200 580 1180 660C1160 760 1090 830 1010 830H585L745 673H955C1040 673 1090 610 1088 545C1087 500 1072 455 1040 415Z"/>
+    <path d="M360 117H955A195 195 0 0 1 1092 455L1035 410H975A70 70 0 0 0 975 270H520Q495 270 478 253Z"/>
+    <path d="M575 410H1035L895 558H690L283 962L480 518Q515 430 575 410Z"/>
+  </svg>
   <div class="hero-glow" aria-hidden="true"></div>
 
   <div class="hero-bar in-1">
@@ -86,11 +90,6 @@
   </div>
 
   <img class="hero-me in-photo" src="assets/bernardo.webp" alt="Bernardo Fracalossi sorrindo, de camiseta preta e braços cruzados" width="900" height="1200" fetchpriority="high">
-
-  <div class="chips" aria-hidden="true">
-    <span class="chip c1"><img src="https://cdn.simpleicons.org/nextdotjs/0D2118" alt="">Next.js</span>
-    <span class="chip c2"><img src="https://cdn.simpleicons.org/typescript/0D2118" alt="">TypeScript</span>
-  </div>
 
   <div class="hero-left in-2">
     <span class="avail"><span class="pulse"></span>Disponível para novos projetos</span>
@@ -103,9 +102,13 @@
   </div>
 
   <div class="hero-right in-3">
-    <div class="code" aria-hidden="true">
-      <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span>bernardo.ts</span></div>
-      <pre id="heroCode"></pre>
+    <div class="chat">
+      <div class="chat-h">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span><b>Bernardo Fracalossi</b><small><i class="pulse"></i>responde pelo WhatsApp</small></span>
+      </div>
+      <div class="chat-body" id="heroChat" aria-hidden="true"></div>
+      <a class="chat-cta" data-wa="Olá, Bernardo! Vim pelo seu site e quero te contar o meu problema." href="#" target="_blank" rel="noopener">Me conte o seu problema <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
     </div>
   </div>
 </section>
@@ -261,42 +264,37 @@
 <section class="sec contact-sec" id="contato" data-theme="light">
   <div class="decor" id="decor" aria-hidden="true"></div>
   <div class="wrap contact">
-    <div>
+    <div class="contact-l">
       <p class="label reveal">Contato</p>
-      <h2 class="reveal">Tem uma ideia? <em>Vamos tirar do papel.</em></h2>
-      <p class="sec-lead reveal">Me conte o que você precisa. Eu respondo pessoalmente.</p>
-      <div class="channels reveal">
-        <a class="channel" data-wa href="#" target="_blank" rel="noopener">
-          <span class="ch-ico" style="--c:#25D366"><img src="https://cdn.simpleicons.org/whatsapp/FFFFFF" alt="" width="22" height="22"></span>
-          <span><b>WhatsApp <em class="online">online</em></b><small>(31) 97107-5127</small></span>
-          <i><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></i>
-        </a>
-        <a class="channel" href="https://instagram.com/bernardofracalossi" target="_blank" rel="noopener">
-          <span class="ch-ico" style="--c:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)"><img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" width="22" height="22"></span>
-          <span><b>Instagram</b><small>@bernardofracalossi</small></span>
-          <i><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></i>
-        </a>
-        <a class="channel" href="https://github.com/fracalossi2020-ai" target="_blank" rel="noopener">
-          <span class="ch-ico" style="--c:#181717"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" width="22" height="22"></span>
-          <span><b>GitHub</b><small>fracalossi2020-ai</small></span>
-          <i><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></i>
-        </a>
+      <h2 class="reveal">Me conte o seu problema. <em>Eu cuido da solução.</em></h2>
+      <p class="sec-lead reveal">Não precisa entender de tecnologia. Escolha o que mais parece com a sua situação e a mensagem já sai pronta.</p>
+      <div class="needs reveal" id="needs">
+        <button type="button" data-tipo="Automação" data-msg="Perco muito tempo respondendo clientes no WhatsApp e queria automatizar o atendimento."><span class="nd-ico" style="--c:var(--n1)"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><span><b>Não dou conta do WhatsApp</b><small>Atendimento automático e respostas rápidas</small></span></button>
+        <button type="button" data-tipo="Site" data-msg="Meu negócio ainda não tem uma presença profissional na internet e eu queria um site."><span class="nd-ico" style="--c:var(--n2)"><svg class="ico" aria-hidden="true"><use href="#i-layout"/></svg></span><span><b>Preciso aparecer na internet</b><small>Site profissional com botão pro WhatsApp</small></span></button>
+        <button type="button" data-tipo="Loja ou cardápio" data-msg="Quero vender ou receber pedidos online, com cardápio ou loja própria."><span class="nd-ico" style="--c:var(--n3)"><svg class="ico" aria-hidden="true"><use href="#i-cart"/></svg></span><span><b>Quero vender online</b><small>Loja ou cardápio com pedidos organizados</small></span></button>
+        <button type="button" data-tipo="Sistema" data-msg="Controlo tudo em planilha e papel e queria um sistema para organizar o meu negócio."><span class="nd-ico" style="--c:var(--n4)"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></span><span><b>Tudo em planilha e papel</b><small>Sistema sob medida, tudo num lugar só</small></span></button>
+      </div>
+      <div class="ch-row reveal">
+        <a class="ch-pill wa" data-wa href="#" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/whatsapp/FFFFFF" alt="" width="18" height="18">(31) 97107-5127</a>
+        <a class="ch-pill ig" href="https://instagram.com/bernardofracalossi" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" width="18" height="18">@bernardofracalossi</a>
+        <a class="ch-pill gh" href="https://github.com/fracalossi2020-ai" target="_blank" rel="noopener" aria-label="GitHub"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" width="18" height="18"></a>
       </div>
     </div>
     <form class="form reveal" id="form" novalidate>
-      <div class="form-head"><img src="assets/logo-escuro.svg" alt="" width="30" height="30"><span><b>Nova mensagem</b><small>Respondo pessoalmente pelo WhatsApp</small></span></div>
+      <div class="form-head"><img src="assets/logo.svg" alt="" width="34" height="34"><span><b>Bernardo Fracalossi</b><small><i class="pulse"></i>Respondo pessoalmente pelo WhatsApp</small></span></div>
       <label class="field"><span>Seu nome</span><input class="input" name="nome" autocomplete="name" required placeholder="Como posso te chamar?"></label>
       <fieldset class="field">
-        <legend>Tipo de projeto</legend>
+        <legend>O que você precisa</legend>
         <div class="pills">
-          <label><input type="radio" name="tipo" value="Sistema" checked><span>Sistema</span></label>
-          <label><input type="radio" name="tipo" value="Site"><span>Site</span></label>
+          <label><input type="radio" name="tipo" value="Site" checked><span>Site</span></label>
+          <label><input type="radio" name="tipo" value="Sistema"><span>Sistema</span></label>
           <label><input type="radio" name="tipo" value="Loja ou cardápio"><span>Loja</span></label>
           <label><input type="radio" name="tipo" value="Automação"><span>Automação</span></label>
+          <label><input type="radio" name="tipo" value="Ainda não sei"><span>Ainda não sei</span></label>
         </div>
       </fieldset>
-      <label class="field"><span>Conte sobre a ideia</span><textarea class="input" name="msg" rows="4" required placeholder="O que você quer construir?"></textarea></label>
-      <button class="btn btn-accent btn-block" type="submit"><img src="https://cdn.simpleicons.org/whatsapp/E9F6C4" alt="" width="18" height="18">Enviar pelo WhatsApp</button>
+      <label class="field"><span>Conte com as suas palavras</span><textarea class="input" name="msg" rows="4" required placeholder="Ex.: tenho uma loja de roupas e quero vender pelo celular"></textarea></label>
+      <button class="btn btn-accent btn-block" type="submit"><img src="https://cdn.simpleicons.org/whatsapp/0D2118" alt="" width="18" height="18">Enviar pelo WhatsApp</button>
       <p class="form-note" id="formNote">A mensagem abre pronta no WhatsApp. É só tocar em enviar.</p>
     </form>
   </div>
@@ -334,6 +332,6 @@
   </article>
 </div>
 
-<script type="module" src="js/main.js?v=20261130f"></script>
+<script type="module" src="js/main.js?v=20261130g"></script>
 </body>
 </html>
