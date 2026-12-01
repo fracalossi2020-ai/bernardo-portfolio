@@ -1,4 +1,4 @@
-import { PROJECTS, SKILLS, SIM, SIM_COLORS, SIM_STYLES, SIM_FONTS, wa, DEFAULT_MSG } from './data.js?v=20261201d';
+import { PROJECTS, SKILLS, SIM, SIM_COLORS, SIM_STYLES, SIM_FONTS, wa, DEFAULT_MSG } from './data.js?v=20261201f';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];

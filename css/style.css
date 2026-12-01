@@ -948,3 +948,11 @@ html,body{overflow-x:clip}
 .verse-ref{background:none;padding:0;color:#A9B1AB;font-size:13px}
 .about-r{justify-content:center}
 .verse mark{color:var(--accent);background:none!important;padding:0}
+/* sobre: texto maior e alinhado ao versículo */
+.about-r{padding-top:clamp(0px,7vw,110px);max-width:560px}
+.about-r .about-lead{font-size:clamp(21px,1.9vw,26px);margin-bottom:22px}
+.about-r p{font-size:18px;line-height:1.7;margin-bottom:18px}
+@media (max-width:980px){.about-r{padding-top:0;max-width:none}.about-r p{font-size:17px}}
+.about{align-items:center}
+.verse{flex:0 0 auto;justify-content:flex-start}
+.about-r{padding-top:0}
