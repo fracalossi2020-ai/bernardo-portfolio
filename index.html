@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Manrope:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/bernardo.webp">
-<link rel="stylesheet" href="css/style.css?v=20261130s">
+<link rel="stylesheet" href="css/style.css?v=20261201d">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Bernardo Fracalossi","jobTitle":"Desenvolvedor de software","sameAs":["https://github.com/fracalossi2020-ai","https://instagram.com/bernardofracalossi"]}
 </script>
@@ -78,6 +78,7 @@
 
 <!-- HERO -->
 <section class="hero" id="top" data-theme="dark">
+  <svg class="hero-lines" viewBox="0 0 480 900" preserveAspectRatio="xMaxYMin slice" aria-hidden="true" shape-rendering="geometricPrecision"><line x1="150" y1="900" x2="630" y2="0" stroke="#C6F06B" stroke-width="20"/><line x1="205" y1="900" x2="685" y2="0" stroke="#F4F4EF" stroke-opacity=".85" stroke-width="6"/><line x1="245" y1="900" x2="725" y2="0" stroke="#C6F06B" stroke-width="4"/></svg>
   <svg class="hero-mark" viewBox="265 70 940 940" aria-hidden="true">
     <path class="mk-g" d="M1040 415C1150 470 1200 580 1180 660C1160 760 1090 830 1010 830H585L745 673H955C1040 673 1090 610 1088 545C1087 500 1072 455 1040 415Z"/>
     <path d="M360 117H955A195 195 0 0 1 1092 455L1035 410H975A70 70 0 0 0 975 270H520Q495 270 478 253Z"/>
@@ -132,7 +133,7 @@
   <div class="work-side">
     <p class="label reveal">Projetos</p>
     <h2 class="reveal">O que eu já <em>construí</em></h2>
-    <p class="sec-lead reveal">Arraste os cards na minha mão, use a rolagem do mouse ou as setas. Toque no card da frente para entrar no site.</p>
+    <p class="sec-lead reveal">Arraste os cards ou use as setas. Toque no da frente para abrir.</p>
     <ol class="plist" id="plist"></ol>
     <div class="pinfo" id="pinfo" aria-live="polite"></div>
     <div class="pnav">
@@ -144,14 +145,14 @@
 </section>
 
 <!-- ESTÚDIO -->
-<section class="sec" id="simulador" data-theme="light">
+<section class="sec" id="simulador" data-theme="dark">
   <div class="wrap">
     <div class="sec-head">
       <div>
         <p class="label reveal">Estúdio</p>
         <h2 class="reveal">Monte seu projeto <em>em tempo real</em></h2>
       </div>
-      <p class="sec-lead reveal">Comece por um exemplo ou monte do zero: tipo, recursos, cor, estilo e fonte. Veja no computador ou no celular e mande o pedido pronto para o meu WhatsApp.</p>
+      <p class="sec-lead reveal">Escolha um exemplo, ajuste do seu jeito e mande o pedido pronto pelo WhatsApp.</p>
     </div>
 
     <div class="studio reveal" id="studio">
@@ -229,7 +230,7 @@
         <div class="st-progress"><i id="simBar"></i></div>
       </div>
     </div>
-    <p class="sim-note reveal">Rascunho ilustrativo. O projeto real é desenhado junto com você.</p>
+    <p class="sim-note reveal">Rascunho ilustrativo. O projeto real é feito junto com você.</p>
   </div>
 </section>
 
@@ -241,23 +242,15 @@
       <h2 class="about-title reveal">Excelência como <em>forma de servir</em></h2>
       <figure class="verse reveal">
         <span class="verse-num" aria-hidden="true">3:23</span>
-        <span class="verse-mark" aria-hidden="true">“</span>
         <blockquote><p>Tudo o que fizerem, façam <mark>de todo o coração</mark>, como para o Senhor.</p></blockquote>
         <figcaption>
-          <span class="verse-ref"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg>Colossenses 3:23</span>
-          <span class="verse-note">O versículo que guia o meu trabalho</span>
+          <span class="verse-ref">Colossenses 3:23</span>
         </figcaption>
       </figure>
     </div>
     <div class="about-r">
-      <p class="about-lead reveal">Tenho 19 anos e sou desenvolvedor de software. Sou cristão, e a minha fé molda a forma como eu trabalho: com <b>honestidade</b>, <b>compromisso</b> e o desejo de entregar <b>excelência</b> em cada detalhe.</p>
-      <p class="reveal">Desenvolvo sistemas, sites e automações para negócios reais, de restaurantes a condomínios e mobilidade urbana. Gosto de entender a rotina de quem vai usar o sistema antes de escrever a primeira linha de código. Acredito que um trabalho bem feito também é uma forma de cuidar das pessoas.</p>
+      <p class="about-lead reveal">Tenho 19 anos, sou cristão e desenvolvedor de software. Trabalho com <b>honestidade</b>, <b>compromisso</b> e <b>excelência</b> em cada detalhe.</p>
       <p class="reveal">Sou noivo da Emily Gandra, minha parceira de vida e o meu maior incentivo.</p>
-      <ul class="values vc">
-        <li class="reveal"><span class="v-ico"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span><span class="v-n">01</span><b>Excelência</b><span class="v-t">Cuidado com cada detalhe, do código à experiência de uso.</span></li>
-        <li class="reveal"><span class="v-ico"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span><span class="v-n">02</span><b>Honestidade</b><span class="v-t">Prazos e escopo combinados de forma clara, sem surpresas.</span></li>
-        <li class="reveal"><span class="v-ico"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="v-n">03</span><b>Proximidade</b><span class="v-t">Você fala direto comigo, do início ao fim.</span></li>
-      </ul>
     </div>
   </div>
 
@@ -279,23 +272,18 @@
 </section>
 
 <!-- CONTATO -->
-<section class="sec contact-sec" id="contato" data-theme="light">
+<section class="sec contact-sec" id="contato" data-theme="dark">
   <div class="decor" id="decor" aria-hidden="true"></div>
   <div class="wrap contact">
     <div class="contact-l">
       <p class="label reveal">Contato</p>
       <h2 class="reveal">Me conte o seu problema. <em>Eu cuido da solução.</em></h2>
-      <p class="sec-lead reveal">Não precisa entender de tecnologia. Escolha o que mais parece com a sua situação e a mensagem já sai pronta.</p>
+      <p class="sec-lead reveal">Escolha a sua situação. A mensagem já sai pronta.</p>
       <div class="needs reveal" id="needs">
-        <button type="button" data-tipo="Automação" data-msg="Perco muito tempo respondendo clientes no WhatsApp e queria automatizar o atendimento."><span class="nd-ico" style="--c:var(--n1)"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><span><b>Não dou conta do WhatsApp</b><small>Atendimento automático e respostas rápidas</small></span></button>
-        <button type="button" data-tipo="Site" data-msg="Meu negócio ainda não tem uma presença profissional na internet e eu queria um site."><span class="nd-ico" style="--c:var(--n2)"><svg class="ico" aria-hidden="true"><use href="#i-layout"/></svg></span><span><b>Preciso aparecer na internet</b><small>Site profissional com botão pro WhatsApp</small></span></button>
-        <button type="button" data-tipo="Loja ou cardápio" data-msg="Quero vender ou receber pedidos online, com cardápio ou loja própria."><span class="nd-ico" style="--c:var(--n3)"><svg class="ico" aria-hidden="true"><use href="#i-cart"/></svg></span><span><b>Quero vender online</b><small>Loja ou cardápio com pedidos organizados</small></span></button>
-        <button type="button" data-tipo="Sistema" data-msg="Controlo tudo em planilha e papel e queria um sistema para organizar o meu negócio."><span class="nd-ico" style="--c:var(--n4)"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></span><span><b>Tudo em planilha e papel</b><small>Sistema sob medida, tudo num lugar só</small></span></button>
-      </div>
-      <div class="ch-row reveal">
-        <a class="ch-pill wa" data-wa href="#" target="_blank" rel="noopener" title="(31) 97107-5127"><img src="https://cdn.simpleicons.org/whatsapp/0E1210" alt="" width="18" height="18">WhatsApp</a>
-        <a class="ch-pill ig" href="https://instagram.com/bernardofracalossi" target="_blank" rel="noopener" title="@bernardofracalossi"><img src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" width="18" height="18">Instagram</a>
-        <a class="ch-pill gh" href="https://github.com/fracalossi2020-ai" target="_blank" rel="noopener" title="fracalossi2020-ai"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" width="18" height="18">GitHub</a>
+        <button type="button" data-tipo="Automação" data-msg="Perco muito tempo respondendo clientes no WhatsApp e queria automatizar o atendimento."><span><b>Não dou conta do WhatsApp</b><small>Atendimento automático e respostas rápidas</small></span></button>
+        <button type="button" data-tipo="Site" data-msg="Meu negócio ainda não tem uma presença profissional na internet e eu queria um site."><span><b>Preciso aparecer na internet</b><small>Site profissional com botão pro WhatsApp</small></span></button>
+        <button type="button" data-tipo="Loja ou cardápio" data-msg="Quero vender ou receber pedidos online, com cardápio ou loja própria."><span><b>Quero vender online</b><small>Loja ou cardápio com pedidos organizados</small></span></button>
+        <button type="button" data-tipo="Sistema" data-msg="Controlo tudo em planilha e papel e queria um sistema para organizar o meu negócio."><span><b>Tudo em planilha e papel</b><small>Sistema sob medida, tudo num lugar só</small></span></button>
       </div>
     </div>
     <form class="form reveal" id="form" novalidate>
@@ -313,7 +301,7 @@
       </fieldset>
       <label class="field"><span>Conte com as suas palavras</span><textarea class="input" name="msg" rows="4" required placeholder="Ex.: tenho uma loja de roupas e quero vender pelo celular"></textarea></label>
       <button class="btn btn-accent btn-block" type="submit"><img src="https://cdn.simpleicons.org/whatsapp/0E1210" alt="" width="18" height="18">Enviar pelo WhatsApp</button>
-      <p class="form-note" id="formNote">A mensagem abre pronta no WhatsApp. É só tocar em enviar.</p>
+      <p class="form-note" id="formNote"></p>
     </form>
   </div>
 
@@ -350,6 +338,6 @@
   </article>
 </div>
 
-<script type="module" src="js/main.js?v=20261130s"></script>
+<script type="module" src="js/main.js?v=20261201d"></script>
 </body>
 </html>

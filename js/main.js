@@ -1,4 +1,4 @@
-import { PROJECTS, SKILLS, SIM, SIM_COLORS, SIM_STYLES, SIM_FONTS, wa, DEFAULT_MSG } from './data.js?v=20261130s';
+import { PROJECTS, SKILLS, SIM, SIM_COLORS, SIM_STYLES, SIM_FONTS, wa, DEFAULT_MSG } from './data.js?v=20261201d';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -236,7 +236,6 @@ function renderModal(i) {
       <div class="m-box"><h4>A solução</h4><p>${esc(p.solution)}</p></div>
     </div>
     <div class="m-sec"><h4>Principais funcionalidades</h4><ul class="m-feats">${p.features.map((f) => `<li>${ico('check')}${esc(f)}</li>`).join('')}</ul></div>
-    <div class="m-sec"><h4>Tecnologias</h4><div class="tags">${p.stack.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</div></div>
     <div class="m-links">
       ${p.links.map((l) => (l.wa
         ? `<a class="btn btn-accent" data-wa="${esc(l.wa)}" href="#" target="_blank" rel="noopener">${esc(l.label)}</a>`
