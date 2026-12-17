@@ -956,3 +956,5 @@ html,body{overflow-x:clip}
 .about{align-items:center}
 .verse{flex:0 0 auto;justify-content:flex-start}
 .about-r{padding-top:0}
+/* nome do início: espera a fonte carregar antes de aparecer (não muda de forma ao atualizar) */
+.fw .hero-name .ln>span{visibility:hidden;animation-play-state:paused}
